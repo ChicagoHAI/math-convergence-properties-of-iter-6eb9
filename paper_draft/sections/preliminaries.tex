@@ -1,0 +1,21 @@
+\section{Preliminaries}
+
+\begin{definition}[Iterated Function Network]
+An iterated function network on a metric space $(X,d)$ consists of:
+\begin{enumerate}
+\item A finite directed graph $G=(V,E)$
+\item A family of functions $\{f_e: X \to X\}_{e \in E}$
+\item An initial state $x_0 \in X^{|V|}$
+\end{enumerate}
+We denote this system as $\IFN(G,\{f_e\},x_0)$.
+\end{definition}
+
+\begin{definition}[Network Lipschitz Constant]
+For an IFN, the network Lipschitz constant $\Lip(G,\{f_e\})$ is defined as:
+\[\Lip(G,\{f_e\}) = \max_{v \in V} \prod_{e \in P_v} \Lip(f_e)\]
+where $P_v$ is the set of paths terminating at vertex $v$.
+\end{definition}
+
+\begin{example}
+Consider a simple IFN with $V=\{1,2\}$ and directed edges $1\to 2$ and $2\to 1$ with contractive mappings $f_1,f_2$ on $\R$. The network Lipschitz constant is $\Lip(f_1)\Lip(f_2)$.
+\end{example}
